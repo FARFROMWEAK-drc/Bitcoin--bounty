@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c",
+  "phase": "dev",
+  "bundle_sha256": "733a75e2d3fb4fa10891c51a3e3d1c87f9169e34c817c3c5b98d341a65b52d17",
+  "dataset_sha256": null,
+  "harness_version": "harness@41a916d46dcec07cf87ab2d8e22077502939999f59d900e93357ae49bcbe4f4f node v26.13.1",
+  "scorer_version": "scorer@c5f19834681051753cda35775281c69c56bbb6645f87dd723d4fd119f91397e7 program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "43fa4d74686e76566918d7c2fd3516d1aad179ab2c34e3b0217cbd6e188b1906",
+      "size": 82735
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "ed49480cd7280fae8f09901d2b5ae78acc74b2ce849b9b7165fc6aa49ac9af36",
+      "size": 19000729
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "544bce70ad5044659e45bbb646379f91befd0732edaf6d9781dd7ce50830e328",
+      "size": 27296
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "243d2d8c4eddbff75560555d5f825e8b411708d939cbcaca3cc6739951f26324",
+      "size": 22630
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "5b1def9045b56fdd0d3d8a0ae0389a14ce5f90904a4883d58c9b8ce0816b690a",
+      "size": 22630
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "688e139bd0e5d01255afe22868a03bcc4c007c89b2c2076633482d83c4f3603d",
+      "size": 3514683
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "3b5ee05fd71935458035e56287bcbe3a23c9b6dab0777edfa4d5ba9523445020",
+      "size": 85
+    }
+  ]
+}
